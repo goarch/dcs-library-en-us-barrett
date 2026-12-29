@@ -7,15 +7,15 @@ meMA.C1.poet = //poets_en_US_barrett.Theofanous
 meMA.C1.title = //titles_en_US_barrett.ti.CanonSaintW
 meMA.C1.verse = //prayers_en_US_barrett.pr.verse_DevoutWoman.text
 
-meMA.Ode1C1H.ode = miscellanea_en_US_barrett.misc.Ode1
-meMA.Ode1C1H.mode = miscellanea_en_US_barrett.misc.Mode2
+meMA.Ode1C1H.ode = he.h.m2_en_US_barrett.heHE.EnVythoKatestrose.ode
+meMA.Ode1C1H.mode = he.h.m2_en_US_barrett.heHE.EnVythoKatestrose.mode
 meMA.Ode1C1H.greekmelody = he.h.m2_en_US_barrett.heHE.EnVythoKatestrose.greekname
 meMA.Ode1C1H.melody = he.h.m2_en_US_barrett.heHE.EnVythoKatestrose.melody
 meMA.Ode1C1H.incipit = he.h.m2_en_US_barrett.heHE.EnVythoKatestrose.incipit
 meMA.Ode1C1H.text = he.h.m2_en_US_barrett.heHE.EnVythoKatestrose.text
 
-meMA.Ode1C11.ode = miscellanea_en_US_barrett.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_barrett.misc.Mode2
+meMA.Ode1C11.ode = he.h.m2_en_US_barrett.heHE.EnVythoKatestrose.ode
+meMA.Ode1C11.mode = he.h.m2_en_US_barrett.heHE.EnVythoKatestrose.mode
 meMA.Ode1C11.greekmelody = he.h.m2_en_US_barrett.heHE.EnVythoKatestrose.greekname
 meMA.Ode1C11.melody = he.h.m2_en_US_barrett.heHE.EnVythoKatestrose.notmetered
 meMA.Ode1C11.incipit = "O glorious Mary, since you…"
@@ -45,15 +45,15 @@ meMA.Ode1C1T.melody = he.h.m2_en_US_barrett.heHE.EnVythoKatestrose.notmetered
 meMA.Ode1C1T.incipit = "O Full of Grace, you…"
 meMA.Ode1C1T.text = "O Full of Grace, you conceived the enhypostatic and life-streaming immortality; rescue me from my missteps and purify me, for my mind is inflamed with passions, and I am bruised and terribly shaken by transgressions."
 
-meMA.Ode3C1H.ode = miscellanea_en_US_barrett.misc.Ode3
-meMA.Ode3C1H.mode = miscellanea_en_US_barrett.misc.Mode2
+meMA.Ode3C1H.ode = he.h.m2_en_US_barrett.heHE.EnPetraMeTisPisteos.ode
+meMA.Ode3C1H.mode = he.h.m2_en_US_barrett.heHE.EnPetraMeTisPisteos.mode
 meMA.Ode3C1H.greekmelody = he.h.m2_en_US_barrett.heHE.EnPetraMeTisPisteos.greekname
 meMA.Ode3C1H.melody = he.h.m2_en_US_barrett.heHE.EnPetraMeTisPisteos.melody
 meMA.Ode3C1H.incipit = he.h.m2_en_US_barrett.heHE.EnPetraMeTisPisteos.incipit
 meMA.Ode3C1H.text = he.h.m2_en_US_barrett.heHE.EnPetraMeTisPisteos.text
 
-meMA.Ode3C11.ode = miscellanea_en_US_barrett.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_barrett.misc.Mode2
+meMA.Ode3C11.ode = he.h.m2_en_US_barrett.heHE.EnPetraMeTisPisteos.ode
+meMA.Ode3C11.mode = he.h.m2_en_US_barrett.heHE.EnPetraMeTisPisteos.mode
 meMA.Ode3C11.greekmelody = he.h.m2_en_US_barrett.heHE.EnPetraMeTisPisteos.greekname
 meMA.Ode3C11.melody = he.h.m2_en_US_barrett.heHE.EnPetraMeTisPisteos.notmetered
 meMA.Ode3C11.incipit = "You soared aloft on divine…"
@@ -77,7 +77,7 @@ meMA.Ode3C1T.melody = he.h.m2_en_US_barrett.heHE.EnPetraMeTisPisteos.notmetered
 meMA.Ode3C1T.incipit = "O Theotokos, we have become…"
 meMA.Ode3C1T.text = "O Theotokos, we have become members of the divine choirs of Angels through your giving birth, for you ineffably conceived our Creator and gave Him, the ineffable one, a body; so we all reverence you as the Mother of God."
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_barrett.misc.Mode8
+meMA.Ode3Kathisma1.mode = he.a.m8_en_US_barrett.heAU.TinSofianKaiLogon.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m8_en_US_barrett.heAU.TinSofianKaiLogon.greekname
 meMA.Ode3Kathisma1.melody = he.a.m8_en_US_barrett.heAU.TinSofianKaiLogon.notmetered
 meMA.Ode3Kathisma1.incipit = "O all-blessed one, you curtailed…"
@@ -93,15 +93,15 @@ meMA.Ode3KathismaSt.melody = he.a.m8_en_US_barrett.heAU.TinSofianKaiLogon.notmet
 meMA.Ode3KathismaSt.incipit = "O Savior, Shepherd, and Lamb…"
 meMA.Ode3KathismaSt.text = "O Savior, Shepherd, and Lamb of God, when the pure Ewe saw you hanged on the Cross unjustly, she mourned and wept most bitterly: Woe is me! O most dearly beloved Child, what is this strange and fearful mystery that I see? I am gutted; I am too weak to groan; I cannot bear to see you delivered to death in this way. But, O Master and Sovereign Lord, take pity on a grieving mother’s cries, and as you foretold, fill my heart with joy when you arise from the grave as the Almighty God."
 
-meMA.Ode4C1H.ode = miscellanea_en_US_barrett.misc.Ode4
-meMA.Ode4C1H.mode = miscellanea_en_US_barrett.misc.Mode2
+meMA.Ode4C1H.ode = he.h.m2_en_US_barrett.heHE.YmnoSeAkoi.ode
+meMA.Ode4C1H.mode = he.h.m2_en_US_barrett.heHE.YmnoSeAkoi.mode
 meMA.Ode4C1H.greekmelody = he.h.m2_en_US_barrett.heHE.YmnoSeAkoi.greekname
 meMA.Ode4C1H.melody = he.h.m2_en_US_barrett.heHE.YmnoSeAkoi.melody
 meMA.Ode4C1H.incipit = he.h.m2_en_US_barrett.heHE.YmnoSeAkoi.incipit
 meMA.Ode4C1H.text = he.h.m2_en_US_barrett.heHE.YmnoSeAkoi.text
 
-meMA.Ode4C11.ode = miscellanea_en_US_barrett.misc.Ode4
-meMA.Ode4C11.mode = miscellanea_en_US_barrett.misc.Mode2
+meMA.Ode4C11.ode = he.h.m2_en_US_barrett.heHE.YmnoSeAkoi.ode
+meMA.Ode4C11.mode = he.h.m2_en_US_barrett.heHE.YmnoSeAkoi.mode
 meMA.Ode4C11.greekmelody = he.h.m2_en_US_barrett.heHE.YmnoSeAkoi.greekname
 meMA.Ode4C11.melody = he.h.m2_en_US_barrett.heHE.YmnoSeAkoi.notmetered
 meMA.Ode4C11.incipit = "O glorious Mary, you were…"
@@ -131,15 +131,15 @@ meMA.Ode4C1T.melody = he.h.m2_en_US_barrett.heHE.YmnoSeAkoi.notmetered
 meMA.Ode4C1T.incipit = "O all-pure Virgin, the one…"
 meMA.Ode4C1T.text = "O all-pure Virgin, the one who has given all things their being of his own accord is united to me in my very being by an indescribable will and God’s incomparable provision. He came forth from you who bore flesh, and he entirely renews me."
 
-meMA.Ode5C1H.ode = miscellanea_en_US_barrett.misc.Ode5
-meMA.Ode5C1H.mode = miscellanea_en_US_barrett.misc.Mode2
+meMA.Ode5C1H.ode = he.h.m2_en_US_barrett.heHE.OFotismos.ode
+meMA.Ode5C1H.mode = he.h.m2_en_US_barrett.heHE.OFotismos.mode
 meMA.Ode5C1H.greekmelody = he.h.m2_en_US_barrett.heHE.OFotismos.greekname
 meMA.Ode5C1H.melody = he.h.m2_en_US_barrett.heHE.OFotismos.melody
 meMA.Ode5C1H.incipit = he.h.m2_en_US_barrett.heHE.OFotismos.incipit
 meMA.Ode5C1H.text = he.h.m2_en_US_barrett.heHE.OFotismos.text
 
-meMA.Ode5C11.ode = miscellanea_en_US_barrett.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_barrett.misc.Mode2
+meMA.Ode5C11.ode = he.h.m2_en_US_barrett.heHE.OFotismos.ode
+meMA.Ode5C11.mode = he.h.m2_en_US_barrett.heHE.OFotismos.mode
 meMA.Ode5C11.greekmelody = he.h.m2_en_US_barrett.heHE.OFotismos.greekname
 meMA.Ode5C11.melody = he.h.m2_en_US_barrett.heHE.OFotismos.notmetered
 meMA.Ode5C11.incipit = "O godly-minded Mary, you made…"
@@ -169,15 +169,15 @@ meMA.Ode5C1T.melody = he.h.m2_en_US_barrett.heHE.OFotismos.notmetered
 meMA.Ode5C1T.incipit = "O Virgin, we know that…"
 meMA.Ode5C1T.text = "O Virgin, we know that you are the Sun of Glory’s dawn, the King’s bright chariot which the Son of the Most High is driving, and an ark of goodness that brings Christ into the world."
 
-meMA.Ode6C1H.ode = miscellanea_en_US_barrett.misc.Ode6
-meMA.Ode6C1H.mode = miscellanea_en_US_barrett.misc.Mode2
+meMA.Ode6C1H.ode = he.h.m2_en_US_barrett.heHE.EnAvyssoPtaismaton.ode
+meMA.Ode6C1H.mode = he.h.m2_en_US_barrett.heHE.EnAvyssoPtaismaton.mode
 meMA.Ode6C1H.greekmelody = he.h.m2_en_US_barrett.heHE.EnAvyssoPtaismaton.greekname
 meMA.Ode6C1H.melody = he.h.m2_en_US_barrett.heHE.EnAvyssoPtaismaton.melody
 meMA.Ode6C1H.incipit = he.h.m2_en_US_barrett.heHE.EnAvyssoPtaismaton.incipit
 meMA.Ode6C1H.text = he.h.m2_en_US_barrett.heHE.EnAvyssoPtaismaton.text
 
-meMA.Ode6C11.ode = miscellanea_en_US_barrett.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_barrett.misc.Mode2
+meMA.Ode6C11.ode = he.h.m2_en_US_barrett.heHE.EnAvyssoPtaismaton.ode
+meMA.Ode6C11.mode = he.h.m2_en_US_barrett.heHE.EnAvyssoPtaismaton.mode
 meMA.Ode6C11.greekmelody = he.h.m2_en_US_barrett.heHE.EnAvyssoPtaismaton.greekname
 meMA.Ode6C11.melody = he.h.m2_en_US_barrett.heHE.EnAvyssoPtaismaton.notmetered
 meMA.Ode6C11.incipit = "O all-blessed Mary, you were…"
@@ -201,15 +201,15 @@ meMA.Ode6C1T.melody = he.h.m2_en_US_barrett.heHE.EnAvyssoPtaismaton.notmetered
 meMA.Ode6C1T.incipit = "O all-blameless one, you are…"
 meMA.Ode6C1T.text = "O all-blameless one, you are the King’s throne that is above the Heavens; for you contained in your own body his entire divine kingship."
 
-meMA.Ode7C1H.ode = miscellanea_en_US_barrett.misc.Ode7
-meMA.Ode7C1H.mode = miscellanea_en_US_barrett.misc.Mode2
+meMA.Ode7C1H.ode = he.h.m2_en_US_barrett.heHE.EikonosChrysis.ode
+meMA.Ode7C1H.mode = he.h.m2_en_US_barrett.heHE.EikonosChrysis.mode
 meMA.Ode7C1H.greekmelody = he.h.m2_en_US_barrett.heHE.EikonosChrysis.greekname
 meMA.Ode7C1H.melody = he.h.m2_en_US_barrett.heHE.EikonosChrysis.melody
 meMA.Ode7C1H.incipit = he.h.m2_en_US_barrett.heHE.EikonosChrysis.incipit
 meMA.Ode7C1H.text = he.h.m2_en_US_barrett.heHE.EikonosChrysis.text
 
-meMA.Ode7C11.ode = miscellanea_en_US_barrett.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_barrett.misc.Mode2
+meMA.Ode7C11.ode = he.h.m2_en_US_barrett.heHE.EikonosChrysis.ode
+meMA.Ode7C11.mode = he.h.m2_en_US_barrett.heHE.EikonosChrysis.mode
 meMA.Ode7C11.greekmelody = he.h.m2_en_US_barrett.heHE.EikonosChrysis.greekname
 meMA.Ode7C11.melody = he.h.m2_en_US_barrett.heHE.EikonosChrysis.notmetered
 meMA.Ode7C11.incipit = "The self-aggrandizing destroyer who puffs…"
@@ -239,15 +239,15 @@ meMA.Ode7C1T.melody = he.h.m2_en_US_barrett.heHE.EikonosChrysis.notmetered
 meMA.Ode7C1T.incipit = "O hallowed Virgin Mother, the…"
 meMA.Ode7C1T.text = "O hallowed Virgin Mother, the Incomprehensible One takes flesh from you, and since he is good, he renews humanity in your womb. And so, as we sing hymns to you as the one who mediates these amazing things, we say: Blessed are you, for you conceived God in the flesh."
 
-meMA.Ode8C1H.ode = miscellanea_en_US_barrett.misc.Ode8
-meMA.Ode8C1H.mode = miscellanea_en_US_barrett.misc.Mode2
+meMA.Ode8C1H.ode = he.h.m2_en_US_barrett.heHE.TonEnKaminoTouPyros.ode
+meMA.Ode8C1H.mode = he.h.m2_en_US_barrett.heHE.TonEnKaminoTouPyros.mode
 meMA.Ode8C1H.greekmelody = he.h.m2_en_US_barrett.heHE.TonEnKaminoTouPyros.greekname
 meMA.Ode8C1H.melody = he.h.m2_en_US_barrett.heHE.TonEnKaminoTouPyros.melody
 meMA.Ode8C1H.incipit = he.h.m2_en_US_barrett.heHE.TonEnKaminoTouPyros.incipit
 meMA.Ode8C1H.text = he.h.m2_en_US_barrett.heHE.TonEnKaminoTouPyros.text
 
-meMA.Ode8C11.ode = miscellanea_en_US_barrett.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_barrett.misc.Mode2
+meMA.Ode8C11.ode = he.h.m2_en_US_barrett.heHE.TonEnKaminoTouPyros.ode
+meMA.Ode8C11.mode = he.h.m2_en_US_barrett.heHE.TonEnKaminoTouPyros.mode
 meMA.Ode8C11.greekmelody = he.h.m2_en_US_barrett.heHE.TonEnKaminoTouPyros.greekname
 meMA.Ode8C11.melody = he.h.m2_en_US_barrett.heHE.TonEnKaminoTouPyros.notmetered
 meMA.Ode8C11.incipit = "You are brilliantly arrayed in…"
@@ -271,15 +271,15 @@ meMA.Ode8C1T.melody = he.h.m2_en_US_barrett.heHE.TonEnKaminoTouPyros.notmetered
 meMA.Ode8C1T.incipit = "O Savior, since you are…"
 meMA.Ode8C1T.text = "O Savior, since you are God, you truly appeared on earth bearing flesh to snatch mankind away from the slayer of mortal, and you preserved her in purity that gave you birth. And so we sing hymns to you unto all the ages."
 
-meMA.Ode9C1H.ode = miscellanea_en_US_barrett.misc.Ode9
-meMA.Ode9C1H.mode = miscellanea_en_US_barrett.misc.Mode2
+meMA.Ode9C1H.ode = he.h.m2_en_US_barrett.heHE.ITonProIliouFostira.ode
+meMA.Ode9C1H.mode = he.h.m2_en_US_barrett.heHE.ITonProIliouFostira.mode
 meMA.Ode9C1H.greekmelody = he.h.m2_en_US_barrett.heHE.ITonProIliouFostira.greekname
 meMA.Ode9C1H.melody = he.h.m2_en_US_barrett.heHE.ITonProIliouFostira.melody
 meMA.Ode9C1H.incipit = he.h.m2_en_US_barrett.heHE.ITonProIliouFostira.incipit
 meMA.Ode9C1H.text = he.h.m2_en_US_barrett.heHE.ITonProIliouFostira.text
 
-meMA.Ode9C11.ode = miscellanea_en_US_barrett.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_barrett.misc.Mode2
+meMA.Ode9C11.ode = he.h.m2_en_US_barrett.heHE.ITonProIliouFostira.ode
+meMA.Ode9C11.mode = he.h.m2_en_US_barrett.heHE.ITonProIliouFostira.mode
 meMA.Ode9C11.greekmelody = he.h.m2_en_US_barrett.heHE.ITonProIliouFostira.greekname
 meMA.Ode9C11.melody = he.h.m2_en_US_barrett.heHE.ITonProIliouFostira.notmetered
 meMA.Ode9C11.incipit = "O all-blessed Mary, you partook…"

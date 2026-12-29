@@ -7,8 +7,8 @@ meMA.C1.poet = //poets_en_US_barrett.Theofanous
 meMA.C1.title = //titles_en_US_barrett.ti.CanonSaintM
 meMA.C1.verse = //prayers_en_US_barrett.pr.verse_SaintM.text
 
-meMA.Ode1C11.ode = miscellanea_en_US_barrett.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_barrett.misc.Mode5
+meMA.Ode1C11.ode = he.h.m5_en_US_barrett.heHE.IpponKaiAnavatin.ode
+meMA.Ode1C11.mode = he.h.m5_en_US_barrett.heHE.IpponKaiAnavatin.mode
 meMA.Ode1C11.greekmelody = he.h.m5_en_US_barrett.heHE.IpponKaiAnavatin.greekname
 meMA.Ode1C11.melody = he.h.m5_en_US_barrett.heHE.IpponKaiAnavatin.notmetered
 meMA.Ode1C11.incipit = "O righteous Andrew…"
@@ -32,8 +32,8 @@ meMA.Ode1C1T.melody = he.h.m5_en_US_barrett.heHE.IpponKaiAnavatin.notmetered
 meMA.Ode1C1T.incipit = "O all-blameless Virgin…"
 meMA.Ode1C1T.text = "O all-blameless Virgin, your Son and God is all desire, untainted sweetness, and the fullness of good things. Entreat Him that they who now flee to you in faith may be rescued."
 
-meMA.Ode3C11.ode = miscellanea_en_US_barrett.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_barrett.misc.Mode5
+meMA.Ode3C11.ode = he.h.m5_en_US_barrett.heHE.OPixasEpOudenos.ode
+meMA.Ode3C11.mode = he.h.m5_en_US_barrett.heHE.OPixasEpOudenos.mode
 meMA.Ode3C11.greekmelody = he.h.m5_en_US_barrett.heHE.OPixasEpOudenos.greekname
 meMA.Ode3C11.melody = he.h.m5_en_US_barrett.heHE.OPixasEpOudenos.notmetered
 meMA.Ode3C11.incipit = "O righteous Andrew…"
@@ -57,21 +57,21 @@ meMA.Ode3C1T.melody = he.h.m5_en_US_barrett.heHE.OPixasEpOudenos.notmetered
 meMA.Ode3C1T.incipit = "O all-blameless Mother of God…"
 meMA.Ode3C1T.text = "O all-blameless Mother of God, you miraculously conceived the one who takes away the sins of the world. I entreat you to rescue me from the captivity of the passions, and that all the wounds of my sins be anointed."
 
-meMA.Ode3H.ode = miscellanea_en_US_barrett.misc.Ode3
-meMA.Ode3H.mode = miscellanea_en_US_barrett.misc.Mode5
+meMA.Ode3H.ode = he.h.m5_en_US_barrett.heHE.OPixasEpOudenos.ode
+meMA.Ode3H.mode = he.h.m5_en_US_barrett.heHE.OPixasEpOudenos.mode
 meMA.Ode3H.greekmelody = he.h.m5_en_US_barrett.heHE.OPixasEpOudenos.greekname
 meMA.Ode3H.melody = he.h.m5_en_US_barrett.heHE.OPixasEpOudenos.melody
 meMA.Ode3H.incipit = he.h.m5_en_US_barrett.heHE.OPixasEpOudenos.incipit
 meMA.Ode3H.text = he.h.m5_en_US_barrett.heHE.OPixasEpOudenos.text
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_barrett.misc.Mode8
+meMA.Ode3Kathisma1.mode = he.a.m8_en_US_barrett.heAU.TinSofianKaiLogon.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m8_en_US_barrett.heAU.TinSofianKaiLogon.greekname
 meMA.Ode3Kathisma1.melody = he.a.m8_en_US_barrett.heAU.TinSofianKaiLogon.notmetered
 meMA.Ode3Kathisma1.incipit = "All-praised Andrew…"
 meMA.Ode3Kathisma1.text = "All-praised Andrew, divine light shone in your heart, and you poured out visions of right teachings while illuminating the entire world. You were the divine instrument of the Spirit, bringing joy to every heart with your sweetest songs, singing hymns to God the Trinity, all of the orders of Saints, and the immaculate Virgin. Intercede with Christ our God that He grant forgiveness of all offences to those who commemorate you with faith and love."
 
-meMA.Ode4C11.ode = miscellanea_en_US_barrett.misc.Ode4
-meMA.Ode4C11.mode = miscellanea_en_US_barrett.misc.Mode5
+meMA.Ode4C11.ode = he.h.m5_en_US_barrett.heHE.TinTheianEnnoisas.ode
+meMA.Ode4C11.mode = he.h.m5_en_US_barrett.heHE.TinTheianEnnoisas.mode
 meMA.Ode4C11.greekmelody = he.h.m5_en_US_barrett.heHE.TinTheianEnnoisas.greekname
 meMA.Ode4C11.melody = he.h.m5_en_US_barrett.heHE.TinTheianEnnoisas.notmetered
 meMA.Ode4C11.incipit = "O God-inspired Andrew…"
@@ -101,8 +101,8 @@ meMA.Ode4C1T.melody = he.h.m5_en_US_barrett.heHE.TinTheianEnnoisas.notmetered
 meMA.Ode4C1T.incipit = "You conceived in your womb…"
 meMA.Ode4C1T.text = "You conceived in your womb without union and with corruption. You gave birth before you experienced pain, and since you gave birth to God in the flesh, after childbirth you remained a virgin."
 
-meMA.Ode5C11.ode = miscellanea_en_US_barrett.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_barrett.misc.Mode5
+meMA.Ode5C11.ode = he.h.m5_en_US_barrett.heHE.OAnavallomenos.ode
+meMA.Ode5C11.mode = he.h.m5_en_US_barrett.heHE.OAnavallomenos.mode
 meMA.Ode5C11.greekmelody = he.h.m5_en_US_barrett.heHE.OAnavallomenos.greekname
 meMA.Ode5C11.melody = he.h.m5_en_US_barrett.heHE.OAnavallomenos.notmetered
 meMA.Ode5C11.incipit = "O all-blessed Andrew, we are sanctified…"
@@ -126,8 +126,8 @@ meMA.Ode5C1T.melody = he.h.m5_en_US_barrett.heHE.OAnavallomenos.notmetered
 meMA.Ode5C1T.incipit = "O all-blameless Virgin…"
 meMA.Ode5C1T.text = "O all-blameless Virgin, I tearfully fall down before you and plead earnestly that through you I may now be delivered from my transgressions and become worthy of eternal joy."
 
-meMA.Ode6C11.ode = miscellanea_en_US_barrett.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_barrett.misc.Mode5
+meMA.Ode6C11.ode = he.h.m5_en_US_barrett.heHE.MainomeninKlydoni.ode
+meMA.Ode6C11.mode = he.h.m5_en_US_barrett.heHE.MainomeninKlydoni.mode
 meMA.Ode6C11.greekmelody = he.h.m5_en_US_barrett.heHE.MainomeninKlydoni.greekname
 meMA.Ode6C11.melody = he.h.m5_en_US_barrett.heHE.MainomeninKlydoni.notmetered
 meMA.Ode6C11.incipit = "O initiate of sacred mysteries…"
@@ -151,15 +151,15 @@ meMA.Ode6C1T.melody = he.h.m5_en_US_barrett.heHE.MainomeninKlydoni.notmetered
 meMA.Ode6C1T.incipit = "O all-blameless Bride of God…"
 meMA.Ode6C1T.text = "O all-blameless Bride of God, the Beginningless One shone forth from the Father, and because of the Incarnation that came to pass through you, he is wholly united to me."
 
-meMA.Ode6H.ode = miscellanea_en_US_barrett.misc.Ode6
-meMA.Ode6H.mode = miscellanea_en_US_barrett.misc.Mode5
+meMA.Ode6H.ode = he.h.m5_en_US_barrett.heHE.MainomeninKlydoni.ode
+meMA.Ode6H.mode = he.h.m5_en_US_barrett.heHE.MainomeninKlydoni.mode
 meMA.Ode6H.greekmelody = he.h.m5_en_US_barrett.heHE.MainomeninKlydoni.greekname
 meMA.Ode6H.melody = he.h.m5_en_US_barrett.heHE.MainomeninKlydoni.melody
 meMA.Ode6H.incipit = he.h.m5_en_US_barrett.heHE.MainomeninKlydoni.incipit
 meMA.Ode6H.text = he.h.m5_en_US_barrett.heHE.MainomeninKlydoni.text
 
-meMA.Ode7C11.ode = miscellanea_en_US_barrett.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_barrett.misc.Mode5
+meMA.Ode7C11.ode = he.h.m5_en_US_barrett.heHE.OYperypsoumenos.ode
+meMA.Ode7C11.mode = he.h.m5_en_US_barrett.heHE.OYperypsoumenos.mode
 meMA.Ode7C11.greekmelody = he.h.m5_en_US_barrett.heHE.OYperypsoumenos.greekname
 meMA.Ode7C11.melody = he.h.m5_en_US_barrett.heHE.OYperypsoumenos.notmetered
 meMA.Ode7C11.incipit = "O righteous Andrew,…"
@@ -183,8 +183,8 @@ meMA.Ode7C1T.melody = he.h.m5_en_US_barrett.heHE.OYperypsoumenos.notmetered
 meMA.Ode7C1T.incipit = "O all-pure Virgin…"
 meMA.Ode7C1T.text = "O all-pure Virgin, He who was previously bodiless now receives a body from your holy womb because of His immeasurable compassion. to Whom we all sing: O God, blessed are You."
 
-meMA.Ode8C11.ode = miscellanea_en_US_barrett.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_barrett.misc.Mode5
+meMA.Ode8C11.ode = he.h.m5_en_US_barrett.heHE.SoiToPantourgo.ode
+meMA.Ode8C11.mode = he.h.m5_en_US_barrett.heHE.SoiToPantourgo.mode
 meMA.Ode8C11.greekmelody = he.h.m5_en_US_barrett.heHE.SoiToPantourgo.greekname
 meMA.Ode8C11.melody = he.h.m5_en_US_barrett.heHE.SoiToPantourgo.notmetered
 meMA.Ode8C11.incipit = "O Father, you joyously leapt…"
@@ -208,15 +208,15 @@ meMA.Ode8C1T.melody = he.h.m5_en_US_barrett.heHE.SoiToPantourgo.notmetered
 meMA.Ode8C1T.incipit = "Come, let us praise…"
 meMA.Ode8C1T.text = "Come, let us praise the pure Theotokos and Maiden, saying with divinely-inspired songs: Hail, O Virgin blessed beyond measure! Through you has joy been bestowed upon our human nature."
 
-meMA.Ode8H.ode = miscellanea_en_US_barrett.misc.Ode8
-meMA.Ode8H.mode = miscellanea_en_US_barrett.misc.Mode5
+meMA.Ode8H.ode = he.h.m5_en_US_barrett.heHE.SoiToPantourgo.ode
+meMA.Ode8H.mode = he.h.m5_en_US_barrett.heHE.SoiToPantourgo.mode
 meMA.Ode8H.greekmelody = he.h.m5_en_US_barrett.heHE.SoiToPantourgo.greekname
 meMA.Ode8H.melody = he.h.m5_en_US_barrett.heHE.SoiToPantourgo.melody
 meMA.Ode8H.incipit = he.h.m5_en_US_barrett.heHE.SoiToPantourgo.incipit
 meMA.Ode8H.text = he.h.m5_en_US_barrett.heHE.SoiToPantourgo.text
 
-meMA.Ode9C11.ode = miscellanea_en_US_barrett.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_barrett.misc.Mode5
+meMA.Ode9C11.ode = he.h.m5_en_US_barrett.heHE.IsaiaChoreve.ode
+meMA.Ode9C11.mode = he.h.m5_en_US_barrett.heHE.IsaiaChoreve.mode
 meMA.Ode9C11.greekmelody = he.h.m5_en_US_barrett.heHE.IsaiaChoreve.greekname
 meMA.Ode9C11.melody = he.h.m5_en_US_barrett.heHE.IsaiaChoreve.notmetered
 meMA.Ode9C11.incipit = "O blessed Andrew…"
@@ -240,8 +240,8 @@ meMA.Ode9C1T.melody = he.h.m5_en_US_barrett.heHE.IsaiaChoreve.notmetered
 meMA.Ode9C1T.incipit = "O Theotokos and Virgin Mother…"
 meMA.Ode9C1T.text = "O Theotokos and Virgin Mother, you disarmed the encroaching and unstoppable violence of death when, in a manner past understanding, you physically gave birth to the eternal Life that Hades, with his bitter mouth, attempted to capture, but was destroyed."
 
-meMA.Ode9H.ode = miscellanea_en_US_barrett.misc.Ode9
-meMA.Ode9H.mode = miscellanea_en_US_barrett.misc.Mode5
+meMA.Ode9H.ode = he.h.m5_en_US_barrett.heHE.IsaiaChoreve.ode
+meMA.Ode9H.mode = he.h.m5_en_US_barrett.heHE.IsaiaChoreve.mode
 meMA.Ode9H.greekmelody = he.h.m5_en_US_barrett.heHE.IsaiaChoreve.greekname
 meMA.Ode9H.melody = he.h.m5_en_US_barrett.heHE.IsaiaChoreve.melody
 meMA.Ode9H.incipit = he.h.m5_en_US_barrett.heHE.IsaiaChoreve.incipit

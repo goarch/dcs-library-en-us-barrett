@@ -2,18 +2,18 @@ A_Resource_Whose_Name = oc.m5.d7_en_US_barrett
 
 ocBK.ModeNaked = miscellanea_en_US_barrett.misc.Mode5.naked
 
-ocVE.Stichera1.mode = miscellanea_en_US_barrett.misc.Mode5
+ocVE.Stichera1.mode = he.a.m5_en_US_barrett.heAU.ChairoisAskitikon.mode
 ocVE.Stichera1.greekmelody = he.a.m5_en_US_barrett.heAU.ChairoisAskitikon.greekname
 ocVE.Stichera1.melody = he.a.m5_en_US_barrett.heAU.ChairoisAskitikon.name
 ocVE.Stichera1.incipit = "…"
 ocVE.Stichera1.text = ""
 
-ocVE.Stichera2.mode = miscellanea_en_US_barrett.misc.Mode5
+ocVE.Stichera2.mode = he.a.m5_en_US_barrett.heAU.ChairoisAskitikon.mode
 ocVE.Stichera2.melody = he.a.m5_en_US_barrett.heAU.ChairoisAskitikon.name
 ocVE.Stichera2.incipit = "…"
 ocVE.Stichera2.text = ""
 
-ocVE.Stichera3.mode = miscellanea_en_US_barrett.misc.Mode5
+ocVE.Stichera3.mode = he.a.m5_en_US_barrett.heAU.ChairoisAskitikon.mode
 ocVE.Stichera3.melody = he.a.m5_en_US_barrett.heAU.ChairoisAskitikon.name
 ocVE.Stichera3.incipit = "…"
 ocVE.Stichera3.text = ""
@@ -58,7 +58,7 @@ ocVE.AposTheotokion.melody = ""
 ocVE.AposTheotokion.incipit = "…"
 ocVE.AposTheotokion.text = ""
 
-ocVE.ApolTheotokionVM.mode = miscellanea_en_US_barrett.misc.Mode5
+ocVE.ApolTheotokionVM.mode = he.a.m5_en_US_barrett.heAU.TonSynanarchonLogon.mode
 ocVE.ApolTheotokionVM.greekmelody = he.a.m5_en_US_barrett.heAU.TonSynanarchonLogon.greekname
 ocVE.ApolTheotokionVM.melody = he.a.m5_en_US_barrett.heAU.TonSynanarchonLogon.name
 ocVE.ApolTheotokionVM.incipit = "…"
@@ -66,7 +66,7 @@ ocVE.ApolTheotokionVM.text = //oc.m5.d1_en_US_barrett.ocVE.ApolTheotokionVM.text
 
 ocMA.MM.Alleluia.text = properties_en_US_barrett.media.key
 
-ocMA.Kathisma11.mode = miscellanea_en_US_barrett.misc.Mode5
+ocMA.Kathisma11.mode = he.a.m5_en_US_barrett.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma11.greekmelody = he.a.m5_en_US_barrett.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma11.melody = he.a.m5_en_US_barrett.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma11.incipit = "…"
@@ -82,7 +82,7 @@ ocMA.Kathisma13.melody = ""
 ocMA.Kathisma13.incipit = "…"
 ocMA.Kathisma13.text = //oc.m5.d5_en_US_barrett.ocMA.Kathisma32.text
 
-ocMA.Kathisma14.mode = miscellanea_en_US_barrett.misc.Mode5
+ocMA.Kathisma14.mode = he.a.m5_en_US_barrett.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma14.greekmelody = he.a.m5_en_US_barrett.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma14.melody = he.a.m5_en_US_barrett.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma14.incipit = "…"
@@ -98,7 +98,7 @@ ocMA.Kathisma22.melody = ""
 ocMA.Kathisma22.incipit = "…"
 ocMA.Kathisma22.text = //tr.d014_en_US_barrett.trMA.Kathisma21.text
 
-ocMA.Kathisma23.mode = miscellanea_en_US_barrett.misc.Mode5
+ocMA.Kathisma23.mode = he.a.m5_en_US_barrett.heAU.TonSynanarchonLogon.mode
 ocMA.Kathisma23.greekmelody = he.a.m5_en_US_barrett.heAU.TonSynanarchonLogon.greekname
 ocMA.Kathisma23.melody = he.a.m5_en_US_barrett.heAU.TonSynanarchonLogon.name
 ocMA.Kathisma23.incipit = "…"
@@ -647,25 +647,25 @@ ocMA.LaudsTheotokion.melody = ""
 ocMA.LaudsTheotokion.incipit = "…"
 ocMA.LaudsTheotokion.text = ""
 
-ocMA.Aposticha1.mode = miscellanea_en_US_barrett.misc.Mode5
+ocMA.Aposticha1.mode = he.a.m5_en_US_barrett.heAU.ChairoisAskitikon.mode
 ocMA.Aposticha1.greekmelody = he.a.m5_en_US_barrett.heAU.ChairoisAskitikon.greekname
 ocMA.Aposticha1.melody = he.a.m5_en_US_barrett.heAU.ChairoisAskitikon.name
 ocMA.Aposticha1.incipit = "…"
 ocMA.Aposticha1.text = ""
 
-ocMA.Aposticha2.mode = miscellanea_en_US_barrett.misc.Mode5
+ocMA.Aposticha2.mode = he.a.m5_en_US_barrett.heAU.ChairoisAskitikon.mode
 ocMA.Aposticha2.greekmelody = he.a.m5_en_US_barrett.heAU.ChairoisAskitikon.greekname
 ocMA.Aposticha2.melody = he.a.m5_en_US_barrett.heAU.ChairoisAskitikon.name
 ocMA.Aposticha2.incipit = "Grant to your departed to…"
 ocMA.Aposticha2.text = "Grant to your departed to sing * your praise, O Lord, with a voice that is harmonious, * to give glory to your great might and mercy to those who are now * taking leave of their cares * and turning to you, * O Master and loving Lord, * as you give beauty and your light, * bestowing sweetness * and communion with divine joy. * Grant as well to them * as a loving God that they may * take rest and take enjoyment of your all-holy purity. * At your throne the angels and the saints attend you with songs of praise; * with them grant your servants * your great mercy and as well, O Lord, sweet rest eternal."
 
-ocMA.Aposticha3.mode = miscellanea_en_US_barrett.misc.Mode5
+ocMA.Aposticha3.mode = he.a.m5_en_US_barrett.heAU.ChairoisAskitikon.mode
 ocMA.Aposticha3.greekmelody = he.a.m5_en_US_barrett.heAU.ChairoisAskitikon.greekname
 ocMA.Aposticha3.melody = he.a.m5_en_US_barrett.heAU.ChairoisAskitikon.name
 ocMA.Aposticha3.incipit = "Grant rest to those asleep…"
 ocMA.Aposticha3.text = "Grant rest to those asleep now in faith, * where prophets’ choirs and ranks of martyrs and apostles * and all from the ages who have been made in you justified * in your saving passion and salvific blood, * through which you redeemed humanity from our captivity, * as many sins as we commit, you forgive them all; * loving God you are, and the friend of all humankind; * for you alone are without sin, the earth you have civilized, * you alone may we call holy and you alone are made free in death; * therefore grant your servants * your great mercy and as well, O Lord, sweet rest eternal."
 
-ocMA.AposTheotokion.mode = miscellanea_en_US_barrett.misc.Mode5
+ocMA.AposTheotokion.mode = he.a.m5_en_US_barrett.heAU.ChairoisAskitikon.mode
 ocMA.AposTheotokion.greekmelody = he.a.m5_en_US_barrett.heAU.ChairoisAskitikon.greekname
 ocMA.AposTheotokion.melody = he.a.m5_en_US_barrett.heAU.ChairoisAskitikon.name
 ocMA.AposTheotokion.incipit = "…"
@@ -758,7 +758,7 @@ octrMA.Kathisma12.melody = ""
 octrMA.Kathisma12.incipit = oc.m5.d7_en_US_barrett.ocMA.Kathisma12.incipit
 octrMA.Kathisma12.text = oc.m5.d7_en_US_barrett.ocMA.Kathisma12.text
 
-octrMA.Kathisma13.mode = miscellanea_en_US_barrett.misc.Mode5
+octrMA.Kathisma13.mode = he.a.m5_en_US_barrett.heAU.TonSynanarchonLogon.mode
 octrMA.Kathisma13.greekmelody = he.a.m5_en_US_barrett.heAU.TonSynanarchonLogon.greekname
 octrMA.Kathisma13.melody = he.a.m5_en_US_barrett.heAU.TonSynanarchonLogon.name
 octrMA.Kathisma13.incipit = "…"
